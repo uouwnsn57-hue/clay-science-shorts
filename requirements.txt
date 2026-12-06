@@ -1,0 +1,5 @@
+pillow
+numpy
+soundfile
+google-genai
+rembg[gpu]

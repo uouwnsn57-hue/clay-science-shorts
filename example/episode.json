@@ -1,0 +1,54 @@
+{
+  "_comment": "가상의 예시 에피소드. 이미지·소리 파일은 저장소에 없으니 직접 만들어 같은 경로에 두세요.",
+  "voice_dir": "audio/vo",
+  "sfx_dir": "audio/sfx",
+  "bgm": "audio/bgm.mp3",
+  "bgm_volume": 0.22,
+  "auto_sfx": true,
+  "colors": {"accent": "#c2410c"},
+  "scenes": [
+    {
+      "line": "L01",
+      "bg": "assets/picked/scene_desk.png",
+      "push": [1.0, 1.15],
+      "captions": ["물 한 컵 마시면,<br>진짜 집중이 잘 될까요?"],
+      "keywords": [{"html": "물 = <b>집중?</b>"}],
+      "items": [
+        {"id": "cup", "img": "assets/cut/prop_cup.png", "x": 690, "y": 560, "w": 260, "at": 0.8, "anim": "pop", "bob": true}
+      ]
+    },
+    {
+      "line": "L02",
+      "bg": "assets/picked/scene_lab.png",
+      "push": [1.08, 1.0],
+      "captions": ["어느 대학 연구팀이", "대학생 100명을<br>두 그룹으로 나눴어요."],
+      "keywords": [{"part": 1, "html": "<b>100명</b> → 2그룹"}],
+      "tags": [{"id": "pin", "text": "📍 OO대학교", "x": 110, "y": 300, "color": "#3a2a22", "at": 0.1, "hide_part": 1}],
+      "texts": [{"id": "n", "html": "100명", "y": 700, "size": 200, "part": 1, "at": 0.3, "anim": "slam", "pulse": true}]
+    },
+    {
+      "line": "L03",
+      "captions": ["한 그룹은 물 한 컵,", "다른 그룹은<br>아무것도 안 마시기.", "그리고 집중력 시험."],
+      "keywords": [{"html": "두 그룹 비교"}, {"part": 2, "html": "<b>집중력</b> 시험"}],
+      "items": [
+        {"id": "a", "img": "assets/cut/prop_cup.png", "x": 150, "y": 620, "w": 300, "at": 0.2, "bob": true},
+        {"id": "b", "img": "assets/cut/mascot_think.png", "x": 600, "y": 600, "w": 340, "part": 1, "at": 0.1, "wobble": true}
+      ],
+      "stamps": [{"id": "st", "text": "시험!", "x": 330, "y": 900, "part": 2, "at": 0.2}],
+      "sfx": [{"name": "ding", "part": 2, "at": 0.2, "vol": 0.3}]
+    },
+    {
+      "line": "L04",
+      "captions": ["이건 형식을 보여 주는<br>가상의 예시예요.", "실제 영상에선<br>진짜 연구만 써요."],
+      "keywords": [{"html": "<b>예시</b>입니다"}],
+      "items": [{"id": "m", "img": "assets/cut/mascot_think.png", "x": 300, "y": 600, "w": 480, "at": 0.1, "bob": true}]
+    }
+  ],
+  "end_card": {
+    "img": "assets/cut/mascot.png",
+    "w": 400,
+    "text": "오늘도 <span style=\"color:#2f5fb8\">한 입 과학</span>",
+    "source": "출처: 저자 et al., <i>학술지</i> (연도)<br>의학적 조언 아님",
+    "duration": 4.5
+  }
+}

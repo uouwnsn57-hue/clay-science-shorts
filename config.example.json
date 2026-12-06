@@ -1,0 +1,19 @@
+{
+  "_comment": "Copy to config.json and edit. config.json is git-ignored.",
+  "ffmpeg_bin": "",
+  "comfy_url": "http://127.0.0.1:8188",
+  "comfy_input_dir": "C:/ComfyUI/ComfyUI/input",
+  "comfy_output_dir": "C:/ComfyUI/ComfyUI/output",
+  "zimage": {
+    "unet": "z_image_turbo_bf16.safetensors",
+    "clip": "qwen_3_4b.safetensors",
+    "vae": "ae.safetensors",
+    "steps": 8
+  },
+  "gemini_key_env": ["GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3"],
+  "tts_model": "gemini-3.8-flash-tts",
+  "tts_voice": "Puck",
+  "rembg_model": "birefnet-general",
+  "font_file": "fonts/Jua-Regular.ttf",
+  "hyperframes_version": "0.9.72"
+}

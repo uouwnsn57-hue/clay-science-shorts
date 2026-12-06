@@ -1,0 +1,20 @@
+{
+  "style": "warm 3D clay animation style, handmade clay miniature, slightly glossy clay, soft cinematic lighting, cute and friendly",
+  "notext": "no text, no letters, no numbers, no logo, no brand",
+  "characters": {
+    "HERO": "a cute clay young person about twenty years old, short messy dark hair, simple round face with small black dot eyes, rosy cheeks, oatmeal beige hoodie, dark jogger pants",
+    "MASCOT": "a cute chubby mascot made of soft squishy white clay, very round body, tiny black bead eyes, pink blush cheeks, short stubby arms"
+  },
+  "items": [
+    {"name": "scene_desk", "kind": "scene", "seeds": [11, 22, 33, 44],
+     "prompt": "A small study room in the afternoon, warm light. {HERO} sits at a desk with open books, looking at a glass of water."},
+    {"name": "scene_lab", "kind": "scene", "seeds": [11, 22, 33, 44],
+     "prompt": "Clay miniature diorama of a bright cozy university research lab, a few desks with computers, pastel colors, no people, nothing on the walls."},
+    {"name": "prop_cup", "kind": "sticker", "seeds": [5, 7],
+     "prompt": "a clear glass cup of water with a few ice cubes"},
+    {"name": "mascot", "kind": "sticker", "seeds": [5, 7, 9],
+     "prompt": "{MASCOT}, waving one paw with a happy smile"},
+    {"name": "mascot_think", "kind": "variant", "base": "assets/picked/mascot.png", "denoise": 0.8, "seeds": [3, 9, 15],
+     "prompt": "{MASCOT}, thinking with one paw on its chin, eyes looking up"}
+  ]
+}

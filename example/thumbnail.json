@@ -1,0 +1,14 @@
+{
+  "bg": "assets/picked/scene_desk.png",
+  "shift": 40,
+  "shade": 150,
+  "lines": [
+    {"text": "물 한 컵이면", "y": 270, "size": 145, "color": "#fffaf2"},
+    {"text": "집중력 ↑?", "y": 450, "size": 175, "color": "#ff7a3d"}
+  ],
+  "stickers": [
+    {"img": "assets/cut/prop_cup.png", "x": 760, "y": 720, "w": 240},
+    {"img": "assets/cut/mascot_think.png", "x": 60, "y": 700, "w": 260}
+  ],
+  "tag": {"text": "100명 실험 (예시)", "x": 320, "y": 640, "color": "#ff6f91"}
+}
